@@ -1,0 +1,35 @@
+{
+  "name": "flip-coin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rsbuild build",
+    "dev": "rsbuild dev --open",
+    "preview": "rsbuild preview"
+  },
+  "dependencies": {
+    "@near-js/providers": "^1.0.1",
+    "@near-wallet-selector/bitte-wallet": "^9.0.2",
+    "@near-wallet-selector/core": "^9.0.2",
+    "@near-wallet-selector/here-wallet": "^9.0.2",
+    "@near-wallet-selector/hot-wallet": "^9.0.2",
+    "@near-wallet-selector/ledger": "^9.0.2",
+    "@near-wallet-selector/meteor-wallet": "^9.0.2",
+    "@near-wallet-selector/meteor-wallet-app": "^9.0.2",
+    "@near-wallet-selector/modal-ui": "^9.0.2",
+    "@near-wallet-selector/my-near-wallet": "^9.0.2",
+    "@near-wallet-selector/near-mobile-wallet": "^9.0.2",
+    "@near-wallet-selector/nightly": "^9.0.2",
+    "@near-wallet-selector/react-hook": "^9.3.0",
+    "@near-wallet-selector/sender": "^9.0.2",
+    "@near-wallet-selector/welldone-wallet": "^9.0.2",
+    "@rsbuild/plugin-node-polyfill": "^1.4.1",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "^1.4.13",
+    "@rsbuild/plugin-react": "^1.3.4"
+  }
+}
